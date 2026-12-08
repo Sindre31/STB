@@ -1,8 +1,20 @@
 // Siste børsmeldinger fra Oslo Børs NewsWeb (issuer 1955 = Storebrand ASA).
 // AUTO-GENERERT av scripts/update-data.mjs — ikke rediger for hånd.
 const STB_NEWSFEED = {
-  "updated": "4. desember 2026",
+  "updated": "8. desember 2026",
   "messages": [
+    {
+      "title": "Status tilbakekjøp av egne aksjer",
+      "date": "2026-12-07",
+      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
+      "url": "https://newsweb.oslobors.no/message/688258"
+    },
+    {
+      "title": "Kjetil R. Krøkje utnevnt til ny konsernsjef",
+      "date": "2026-12-07",
+      "category": "INNSIDEINFORMASJON",
+      "url": "https://newsweb.oslobors.no/message/688242"
+    },
     {
       "title": "Status tilbakekjøp av egne aksjer",
       "date": "2026-11-30",
@@ -10,46 +22,34 @@ const STB_NEWSFEED = {
       "url": "https://newsweb.oslobors.no/message/687746"
     },
     {
-      "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-11-09",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/685980"
-    },
-    {
-      "title": "Resultater for tredje kvartal 2026",
-      "date": "2026-10-21",
-      "category": "HALVÅRSRAPPORT",
-      "url": "https://newsweb.oslobors.no/message/684456"
-    },
-    {
-      "title": "Påminnelse - Invitasjon til resultatpresentasjon for 3. kvartal 2026",
-      "date": "2026-10-20",
-      "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "url": "https://newsweb.oslobors.no/message/684404"
-    },
-    {
-      "title": "Registrering av kapitalforhøyelse",
-      "date": "2026-10-19",
-      "category": "KAPITAL- OG STEMMERETTSENDRINGER",
-      "url": "https://newsweb.oslobors.no/message/684321"
-    },
-    {
-      "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-10-19",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/684275"
-    },
-    {
-      "title": "Vedtak om kapitalforhøyelse",
-      "date": "2026-10-16",
+      "title": "Medhold i tingretten i skattesak",
+      "date": "2026-11-17",
       "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "url": "https://newsweb.oslobors.no/message/684202"
+      "url": "https://newsweb.oslobors.no/message/686659"
+    },
+    {
+      "title": "District Court rules in favour of Storebrand in tax case",
+      "date": "2026-11-17",
+      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
+      "url": "https://newsweb.oslobors.no/message/686658"
     },
     {
       "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-09-28",
+      "date": "2026-11-16",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/683127"
+      "url": "https://newsweb.oslobors.no/message/686552"
+    },
+    {
+      "title": "Status tilbakekjøp av egne aksjer",
+      "date": "2026-10-26",
+      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
+      "url": "https://newsweb.oslobors.no/message/684779"
+    },
+    {
+      "title": "Meldepliktig handel for primærinnsider",
+      "date": "2026-10-23",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "url": "https://newsweb.oslobors.no/message/684695"
     }
   ]
 };
