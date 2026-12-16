@@ -4,6 +4,18 @@ const STB_NEWSFEED = {
   "updated": "16. desember 2026",
   "messages": [
     {
+      "title": "Interest Adjustment",
+      "date": "2026-12-16",
+      "category": "RENTEREGULERING",
+      "url": "https://newsweb.oslobors.no/message/689138"
+    },
+    {
+      "title": "Rentefastsettelse",
+      "date": "2026-12-16",
+      "category": "RENTEREGULERING",
+      "url": "https://newsweb.oslobors.no/message/689123"
+    },
+    {
       "title": "Status tilbakekjøp av egne aksjer",
       "date": "2026-12-14",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
@@ -38,18 +50,6 @@ const STB_NEWSFEED = {
       "date": "2026-10-05",
       "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
       "url": "https://newsweb.oslobors.no/message/683576"
-    },
-    {
-      "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-10-05",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/683554"
-    },
-    {
-      "title": "Quarterly Newsletter Q3 2026",
-      "date": "2026-09-16",
-      "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
-      "url": "https://newsweb.oslobors.no/message/682505"
     }
   ]
 };
