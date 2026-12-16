@@ -1,7 +1,7 @@
 // Siste børsmeldinger fra Oslo Børs NewsWeb (issuer 1955 = Storebrand ASA).
 // AUTO-GENERERT av scripts/update-data.mjs — ikke rediger for hånd.
 const STB_NEWSFEED = {
-  "updated": "15. desember 2026",
+  "updated": "16. desember 2026",
   "messages": [
     {
       "title": "Status tilbakekjøp av egne aksjer",
@@ -20,6 +20,12 @@ const STB_NEWSFEED = {
       "date": "2026-11-02",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
       "url": "https://newsweb.oslobors.no/message/685311"
+    },
+    {
+      "title": "Status tilbakekjøp av egne aksjer",
+      "date": "2026-10-12",
+      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
+      "url": "https://newsweb.oslobors.no/message/683921"
     },
     {
       "title": "Invitasjon til resultatpresentasjon for 3. kvartal 2026",
@@ -44,12 +50,6 @@ const STB_NEWSFEED = {
       "date": "2026-09-16",
       "category": "IKKE-INFORMASJONSPLIKTIGE PRESSEMELDINGER",
       "url": "https://newsweb.oslobors.no/message/682505"
-    },
-    {
-      "title": "Interest Adjustment",
-      "date": "2026-09-16",
-      "category": "RENTEREGULERING",
-      "url": "https://newsweb.oslobors.no/message/682475"
     }
   ]
 };
