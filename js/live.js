@@ -2,23 +2,23 @@
 // main.js legger disse verdiene over den håndkuraterte dataen i data.js ved innlasting.
 // dataDate = siste handelsdato; brukes til å vise et varsel hvis dataene blir utdaterte.
 const STB_LIVE = {
-  "updated": "22. desember 2026",
-  "dataDate": "2026-12-22",
+  "updated": "23. desember 2026",
+  "dataDate": "2026-12-23",
   "quote": {
-    "price": 204.4,
-    "change": 1.4,
-    "changePct": 0.69,
+    "price": 207.8,
+    "change": 3.4,
+    "changePct": 1.66,
     "week52Low": 163.1,
     "week52High": 208.8,
-    "volume": 431214,
-    "peTtm": 19.52,
-    "peForward": 15.04,
-    "dividendYield": 2.69,
-    "marketCap": 85.1,
-    "epsTtm": 10.47,
+    "volume": 511461,
+    "peTtm": 20,
+    "peForward": 15.29,
+    "dividendYield": 2.64,
+    "marketCap": 86.52,
+    "epsTtm": 10.39,
     "forwardEps": 13.59,
     "bookValue": 78.1,
-    "priceToBook": 2.62,
+    "priceToBook": 2.66,
     "beta": 0.52,
     "analystTarget": 209.5,
     "analystHigh": 245,
@@ -30,53 +30,53 @@ const STB_LIVE = {
     "fx": {
       "NOK": 1,
       "DKK": 1.42,
-      "EUR": 10.626
+      "EUR": 10.621
     },
     "perf": {
-      "oneY": 19.5,
-      "fiveY": 138.3,
-      "sinceGraph": 381.7
+      "oneY": 21,
+      "fiveY": 142.2,
+      "sinceGraph": 389.7
     }
   },
   "peers": {
     "STB.OL": {
-      "pe": 19.52,
-      "dividendYield": 2.69,
-      "marketCap": 85.1,
-      "priceToBook": 2.62,
-      "price": 204.4,
-      "oneYearPct": 19
+      "pe": 20,
+      "dividendYield": 2.64,
+      "marketCap": 86.52,
+      "priceToBook": 2.66,
+      "price": 207.8,
+      "oneYearPct": 21
     },
     "GJF.OL": {
-      "pe": 21.06,
-      "dividendYield": 3.46,
-      "priceToBook": 6.43,
-      "price": 291.2,
-      "oneYearPct": -2.5
+      "pe": 21.32,
+      "dividendYield": 3.43,
+      "priceToBook": 6.51,
+      "price": 294.8,
+      "oneYearPct": -1.3
     },
     "PROT.OL": {
-      "pe": 17.69,
-      "dividendYield": 3.89,
-      "marketCap": 42.97,
-      "priceToBook": 5.9,
-      "price": 522,
-      "oneYearPct": -0.6
+      "pe": 17.93,
+      "dividendYield": 3.83,
+      "marketCap": 43.54,
+      "priceToBook": 5.98,
+      "price": 529,
+      "oneYearPct": 0.8
     },
     "TRYG.CO": {
-      "pe": 22.56,
-      "dividendYield": 5.04,
-      "marketCap": 103.92,
-      "priceToBook": 2.91,
-      "price": 174.4,
-      "oneYearPct": 5.8
+      "pe": 22.64,
+      "dividendYield": 4.93,
+      "marketCap": 104.28,
+      "priceToBook": 2.92,
+      "price": 175,
+      "oneYearPct": 6.1
     },
     "SAMPO.HE": {
-      "pe": 22.67,
-      "dividendYield": 3.5,
-      "marketCap": 27.3,
-      "priceToBook": 3.57,
-      "price": 10.43,
-      "oneYearPct": 1.6
+      "pe": 22.86,
+      "dividendYield": 3.45,
+      "marketCap": 27.53,
+      "priceToBook": 3.6,
+      "price": 10.52,
+      "oneYearPct": 2.4
     }
   }
 };
