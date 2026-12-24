@@ -1,6 +1,6 @@
 // Data-helse: status per kilde ved siste kjøring. AUTO-GENERERT av scripts/update-data.mjs.
 const STB_HEALTH = {
-  "updated": "23. desember 2026",
+  "updated": "24. desember 2026",
   "dataDate": "2026-12-23",
   "sources": {
     "Kursserier": {
@@ -9,7 +9,7 @@ const STB_HEALTH = {
     },
     "Nøkkeltall": {
       "ok": true,
-      "n": 14
+      "n": 13
     },
     "Peers": {
       "ok": true,
@@ -21,11 +21,11 @@ const STB_HEALTH = {
     },
     "Innsidehandel": {
       "ok": true,
-      "n": 4
+      "n": 3
     },
     "Tilbakekjøp": {
       "ok": true,
-      "n": 74
+      "n": 79
     },
     "Børsmeldinger": {
       "ok": true,

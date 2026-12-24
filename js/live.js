@@ -2,7 +2,7 @@
 // main.js legger disse verdiene over den håndkuraterte dataen i data.js ved innlasting.
 // dataDate = siste handelsdato; brukes til å vise et varsel hvis dataene blir utdaterte.
 const STB_LIVE = {
-  "updated": "23. desember 2026",
+  "updated": "24. desember 2026",
   "dataDate": "2026-12-23",
   "quote": {
     "price": 207.8,
@@ -13,7 +13,7 @@ const STB_LIVE = {
     "volume": 511461,
     "peTtm": 20,
     "peForward": 15.29,
-    "dividendYield": 2.64,
+    "dividendYield": 2.6,
     "marketCap": 86.52,
     "epsTtm": 10.39,
     "forwardEps": 13.59,
@@ -23,14 +23,13 @@ const STB_LIVE = {
     "analystTarget": 209.5,
     "analystHigh": 245,
     "analystLow": 154,
-    "analystRating": "Kjøp",
     "analystCount": 10,
     "policyRate": 4.5,
     "policyRateChg": 0.25,
     "fx": {
       "NOK": 1,
-      "DKK": 1.42,
-      "EUR": 10.621
+      "DKK": 1.423,
+      "EUR": 10.644
     },
     "perf": {
       "oneY": 21,
@@ -41,22 +40,22 @@ const STB_LIVE = {
   "peers": {
     "STB.OL": {
       "pe": 20,
-      "dividendYield": 2.64,
+      "dividendYield": 2.6,
       "marketCap": 86.52,
       "priceToBook": 2.66,
       "price": 207.8,
       "oneYearPct": 21
     },
     "GJF.OL": {
-      "pe": 21.32,
-      "dividendYield": 3.43,
+      "pe": 21.58,
+      "dividendYield": 3.39,
       "priceToBook": 6.51,
       "price": 294.8,
       "oneYearPct": -1.3
     },
     "PROT.OL": {
       "pe": 17.93,
-      "dividendYield": 3.83,
+      "dividendYield": 3.78,
       "marketCap": 43.54,
       "priceToBook": 5.98,
       "price": 529,
@@ -64,7 +63,7 @@ const STB_LIVE = {
     },
     "TRYG.CO": {
       "pe": 22.64,
-      "dividendYield": 4.93,
+      "dividendYield": 4.91,
       "marketCap": 104.28,
       "priceToBook": 2.92,
       "price": 175,
@@ -72,7 +71,7 @@ const STB_LIVE = {
     },
     "SAMPO.HE": {
       "pe": 22.86,
-      "dividendYield": 3.45,
+      "dividendYield": 3.42,
       "marketCap": 27.53,
       "priceToBook": 3.6,
       "price": 10.52,
