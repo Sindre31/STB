@@ -2,7 +2,7 @@
 // main.js legger disse verdiene over den håndkuraterte dataen i data.js ved innlasting.
 // dataDate = siste handelsdato; brukes til å vise et varsel hvis dataene blir utdaterte.
 const STB_LIVE = {
-  "updated": "24. desember 2026",
+  "updated": "25. desember 2026",
   "dataDate": "2026-12-23",
   "quote": {
     "price": 207.8,
@@ -29,7 +29,7 @@ const STB_LIVE = {
     "fx": {
       "NOK": 1,
       "DKK": 1.423,
-      "EUR": 10.644
+      "EUR": 10.64
     },
     "perf": {
       "oneY": 21,
