@@ -1,7 +1,7 @@
 // Siste børsmeldinger fra Oslo Børs NewsWeb (issuer 1955 = Storebrand ASA).
 // AUTO-GENERERT av scripts/update-data.mjs — ikke rediger for hånd.
 const STB_NEWSFEED = {
-  "updated": "25. desember 2026",
+  "updated": "29. desember 2026",
   "messages": [
     {
       "title": "Tilbakekjøpsprogram av egne aksjer fullført",
@@ -11,15 +11,27 @@ const STB_NEWSFEED = {
     },
     {
       "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/687746"
+      "url": "https://newsweb.oslobors.no/message/688258"
+    },
+    {
+      "title": "Kjetil R. Krøkje utnevnt til ny konsernsjef",
+      "date": "2026-12-07",
+      "category": "INNSIDEINFORMASJON",
+      "url": "https://newsweb.oslobors.no/message/688242"
     },
     {
       "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-11-09",
+      "date": "2026-11-16",
       "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/685980"
+      "url": "https://newsweb.oslobors.no/message/686552"
+    },
+    {
+      "title": "Meldepliktig handel for primærinnsider",
+      "date": "2026-10-23",
+      "category": "MELDEPLIKTIG HANDEL FOR PRIMÆRINNSIDERE",
+      "url": "https://newsweb.oslobors.no/message/684695"
     },
     {
       "title": "Resultater for tredje kvartal 2026",
@@ -38,18 +50,6 @@ const STB_NEWSFEED = {
       "date": "2026-10-19",
       "category": "KAPITAL- OG STEMMERETTSENDRINGER",
       "url": "https://newsweb.oslobors.no/message/684321"
-    },
-    {
-      "title": "Status tilbakekjøp av egne aksjer",
-      "date": "2026-10-19",
-      "category": "UTSTEDERS MELDEPLIKT VED HANDEL I EGNE AKSJER",
-      "url": "https://newsweb.oslobors.no/message/684275"
-    },
-    {
-      "title": "Vedtak om kapitalforhøyelse",
-      "date": "2026-10-16",
-      "category": "ANNEN INFORMASJONSPLIKTIG REGULATORISK INFORMASJON",
-      "url": "https://newsweb.oslobors.no/message/684202"
     }
   ]
 };
