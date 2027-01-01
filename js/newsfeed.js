@@ -1,7 +1,7 @@
 // Siste børsmeldinger fra Oslo Børs NewsWeb (issuer 1955 = Storebrand ASA).
 // AUTO-GENERERT av scripts/update-data.mjs — ikke rediger for hånd.
 const STB_NEWSFEED = {
-  "updated": "31. desember 2026",
+  "updated": "1. januar 2027",
   "messages": [
     {
       "title": "Tilbakekjøpsprogram av egne aksjer fullført",
